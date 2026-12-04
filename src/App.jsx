@@ -5,11 +5,15 @@ import Projects from './pages/Projects';
 import Education from './pages/Education';
 import Services from './pages/Services';
 import Contact from './pages/Contact';
+import './App.css';
 
 export default function App() {
   return (
     <BrowserRouter>
       <nav aria-label="Main navigation">
+        <NavLink to="/" end className="site-logo" aria-label="Portfolio home">
+          P
+        </NavLink>
         <ul>
           <li><NavLink to="/" end>Home</NavLink></li>
           <li><NavLink to="/about">About Me</NavLink></li>
